@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NovaEdge — Algorithmic Trading, Simplified</title>
+<meta name="description" content="NovaEdge is a practice/learning project: a fintech-style landing page built to study layout, motion, and UI patterns." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="noise-overlay"></div>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark">N</span>
+      <span class="brand-name">NovaEdge</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#features">Features</a>
+      <a href="#engine">Engine</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#roadmap">Roadmap</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#get-started" class="btn btn-ghost">Log in</a>
+      <a href="#get-started" class="btn btn-primary">Get started</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> Now supporting 8 connected exchanges</p>
+        <h1>Trade smarter with <span class="text-gradient">adaptive strategy engines</span>.</h1>
+        <p class="hero-sub">
+          NovaEdge blends rules-based automation with real-time signal scoring, so your
+          portfolio reacts to shifting conditions without you staring at a screen all day.
+        </p>
+        <div class="hero-cta">
+          <a href="#get-started" class="btn btn-primary btn-lg">Create free account</a>
+          <a href="#how-it-works" class="btn btn-outline btn-lg">See how it works</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item"><strong>12k+</strong><span>Active users</span></div>
+          <div class="trust-item"><strong>6</strong><span>Strategy modules</span></div>
+          <div class="trust-item"><strong>24/7</strong><span>Automated monitoring</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="glow"></div>
+        <div class="mock-panel">
+          <div class="mock-panel-header">
+            <span class="mock-dot red"></span><span class="mock-dot yellow"></span><span class="mock-dot green"></span>
+            <span class="mock-title">Live signal feed</span>
+          </div>
+          <div class="mock-chart">
+            <svg viewBox="0 0 300 120" preserveAspectRatio="none">
+              <polyline points="0,90 30,80 60,85 90,60 120,65 150,40 180,50 210,25 240,35 270,15 300,20"
+                        fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs>
+                <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#7C6CFF"/>
+                  <stop offset="100%" stop-color="#37E6C4"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <ul class="mock-rows">
+            <li><span>BTC / USDT</span><span class="up">+2.14%</span></li>
+            <li><span>ETH / USDT</span><span class="up">+1.02%</span></li>
+            <li><span>SOL / USDT</span><span class="down">-0.38%</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGOS -->
+  <section class="logo-strip">
+    <div class="container">
+      <p class="logo-strip-label">Connects with the exchanges you already use</p>
+      <div class="logo-row">
+        <span>Kraken</span><span>Coinbase</span><span>Bybit</span><span>OKX</span><span>Binance</span><span>Bitstamp</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Why NovaEdge</p>
+        <h2>Everything you need to automate a strategy, in one place.</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon">📈</div>
+          <h3>Six strategy modules</h3>
+          <p>Momentum, mean-reversion, grid, DCA, breakout, and a custom rules builder for your own logic.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">🔐</div>
+          <h3>Non-custodial wallet</h3>
+          <p>Funds stay in exchange-linked accounts you control — NovaEdge only ever places orders on your behalf.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">🔄</div>
+          <h3>Unified exchange access</h3>
+          <p>Connect multiple exchanges and route strategies to whichever venue has the best liquidity.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3>Performance reporting</h3>
+          <p>Daily, weekly, and per-strategy breakdowns so you always know what's actually working.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">🛡️</div>
+          <h3>Risk guardrails</h3>
+          <p>Position sizing limits, max-drawdown stops, and kill switches you configure once and forget.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">🤝</div>
+          <h3>Referral rewards</h3>
+          <p>Share your invite link and earn a share of fees from traders you bring to the platform.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENGINE / STATS -->
+  <section class="engine" id="engine">
+    <div class="container engine-inner">
+      <div class="section-head">
+        <p class="eyebrow">Under the hood</p>
+        <h2>A signal engine that never clocks out.</h2>
+        <p class="section-sub">
+          Every strategy module scores incoming market data continuously and only acts when
+          confidence clears your configured threshold.
+        </p>
+      </div>
+      <div class="stat-grid">
+        <div class="stat-card">
+          <span class="stat-value" data-target="38" data-suffix="/min">0</span>
+          <span class="stat-label">Signals generated</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" data-target="8" data-suffix="">0</span>
+          <span class="stat-label">Connected exchanges</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" data-target="99" data-suffix=".9%">0</span>
+          <span class="stat-label">Uptime, last 90 days</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" data-target="120" data-suffix="ms">0</span>
+          <span class="stat-label">Median order latency</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Getting started</p>
+        <h2>Live in four steps.</h2>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num">01</span>
+          <h3>Create your account</h3>
+          <p>Sign up and verify your email — no lengthy onboarding forms.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">02</span>
+          <h3>Connect an exchange</h3>
+          <p>Link a read/trade API key from any supported exchange. Withdrawal permissions are never requested.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">03</span>
+          <h3>Pick a strategy</h3>
+          <p>Choose a preset module or build your own from simple condition blocks.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">04</span>
+          <h3>Monitor & adjust</h3>
+          <p>Watch performance roll in and tune risk settings any time — nothing is locked in.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section class="roadmap" id="roadmap">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Roadmap</p>
+        <h2>What's shipped, and what's next.</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item done">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <h4>Q1 — Core engine launch</h4>
+            <p>Momentum and mean-reversion modules, single-exchange support.</p>
+          </div>
+        </div>
+        <div class="timeline-item done">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <h4>Q2 — Multi-exchange routing</h4>
+            <p>Added Kraken, Bybit, and OKX; introduced performance reporting.</p>
+          </div>
+        </div>
+        <div class="timeline-item active">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <h4>Q3 — Custom strategy builder</h4>
+            <p>Drag-and-drop condition blocks for building rules without code.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <h4>Q4 — Mobile app</h4>
+            <p>iOS and Android apps with push alerts for strategy events.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="get-started">
+    <div class="container cta-inner">
+      <h2>Ready to put your strategy on autopilot?</h2>
+      <p>No credit card required. Connect an exchange in read-only mode to try it risk-free.</p>
+      <a href="#top" class="btn btn-primary btn-lg">Create free account</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark">N</span>
+      <span class="brand-name">NovaEdge</span>
+      <p>A learning/practice project exploring fintech landing page design and front-end patterns. Not a real trading product.</p>
+    </div>
+    <div class="footer-links">
+      <div>
+        <h5>Product</h5>
+        <a href="#features">Features</a>
+        <a href="#engine">Engine</a>
+        <a href="#roadmap">Roadmap</a>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <a href="#top">About</a>
+        <a href="#top">Blog</a>
+        <a href="#top">Careers</a>
+      </div>
+      <div>
+        <h5>Legal</h5>
+        <a href="#top">Terms</a>
+        <a href="#top">Privacy</a>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>&copy; 2026 NovaEdge. Built as a personal learning project.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
